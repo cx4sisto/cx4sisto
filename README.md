@@ -1,5 +1,3 @@
-# cx4sisto
-
 **Web Pentester · Vulnerability Researcher**
 
 > "Hackers are the immune system of the internet."
